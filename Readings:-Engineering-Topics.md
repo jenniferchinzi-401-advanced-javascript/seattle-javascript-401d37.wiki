@@ -63,6 +63,29 @@ _4. Stuck?_
 
 ---
 
-# [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
+# [The 5 Whys and Hows](https://www.mindtools.com/pages/article/newTMC_5W.htm)
 
-*Waiting on new Link*
+> When a problem occurs, ask 'Why?'  The best results come from asking the question of those with hands-on experience of the process or problem in question.
+
+1. Assemble a Team
+* The team should include a facilitator and people familiar with the problem and the process.
+
+2. Define the Problem
+* The team should be able to agree on a problem statement
+
+3. Ask the First 'Why?'
+* Answers should be grounded in fact
+* Write down answers as succinct, descriptive phrases.
+
+4. Ask 'Why?' 4 More Times
+* Helps the team dig deeper into the root cause of the issue and brainstorm preventative measures
+* 5 is not a hard and fast number - some issues may resolve faster, others may require more 'Why?'s
+
+5. Know When to Stop
+* You've reached the root cause when asking 'Why?' no longer produces useful responses
+
+6. Address the Root Causes(s)
+* The team should discuss and agree on counter-measures that will prevent the issue from arising in the future
+
+7. Monitor Your Measures
+* Pay attention going forward - did the counter-measures work as intended?  The process can always be repeated if it feels like the root cause may not have been addressed after all.
